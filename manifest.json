@@ -1,0 +1,36 @@
+{
+  "name": "GymDocs - Fichas de Treino",
+  "short_name": "GymDocs",
+  "description": "Criação e gerenciamento de fichas de treino personalizadas",
+  "start_url": "/Gymdocs/",
+  "scope": "/Gymdocs/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#e01a1a",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "categories": ["health", "fitness", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Novo Treino",
+      "short_name": "Novo",
+      "description": "Criar um novo treino",
+      "url": "/Gymdocs/?action=new"
+    }
+  ]
+}
